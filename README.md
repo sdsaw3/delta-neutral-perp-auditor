@@ -54,3 +54,10 @@ python3 -W error -m unittest discover -s . -p "test_*.py" -v
 ## License
 
 MIT. Perpetual futures trading carries real risk of loss from price divergence, fees, funding, and leverage.
+
+## Live Production Benchmarks & Video Guides (Dec 2026)
+
+- Verified DeFiLlama Ranking: **#19 globally** among 122 perp interfaces with **$1.26B+** cumulative volume ([DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore))
+- Cross-Venue Comparisons: [Vesper vs Atoma](https://sypherscore.com/atoma-alternative) | [Vesper vs Tread.fi](https://sypherscore.com/treadfi-alternative) | [Vesper AXIS Guide](https://sypherscore.com/vesper-axis-trading-bot)
+- Video Guides: [2026 Bot Cost & Custody Comparison](https://youtu.be/MwrpGs6nm70) | [PopDEX & TxFlow Guide](https://youtu.be/AI-1tBPo7S0) | [QFEX Guide](https://youtu.be/HV-jIxSn_So)
+- Multilingual Hubs: [English](https://sypherscore.com/vesper) | [中文](https://sypherscore.com/zh/vesper) | [한국어](https://sypherscore.com/ko/vesper) | [Read-Only MCP](https://sypherscore.com/mcp)
